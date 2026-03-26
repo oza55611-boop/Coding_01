@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My School</title>
+
+<style>
+body{
+    font-family: Arial;
+    margin:0;
+    background-color:#f4f4f4;
+}
+
+header{
+    background-color:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#34495e;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+section{
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+    box-shadow:0 0 5px gray;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Welcome to My School</h1>
+<p>Learning Today, Leading Tomorrow</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Classes</a>
+<a href="#">Contact</a>
+</nav>
+
+<section>
+
+<div class="card">
+<h2>About Our School</h2>
+<p>Our school provides quality education and encourages students to develop knowledge, discipline, and creativity.</p>
+</div>
+
+<div class="card">
+<h2>Our Mission</h2>
+<p>Our mission is to create responsible and intelligent students who will build a better future.</p>
+</div>
+
+<div class="card">
+<h2>Classes</h2>
+<ul>
+<li>Primary Education</li>
+<li>Secondary Education</li>
+<li>Computer Education</li>
+<li>Sports and Activities</li>
+</ul>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 My School Website</p>
+</footer>
+
+</body>
+</html>
